@@ -46,7 +46,7 @@ export default function AnimatedHeroContent() {
         <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400/80" />
 
         <span className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
-          Available for opportunities
+          Open to opportunities
         </span>
       </motion.div>
 

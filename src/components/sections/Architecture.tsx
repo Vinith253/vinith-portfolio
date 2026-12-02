@@ -7,10 +7,11 @@ const architectureLayers = [
   {
     number: "01",
     title: "Experience",
-    subtitle: "Mobile UI",
+    subtitle: "React & Mobile UI",
     description:
-      "Composable interfaces built around reusable components, design systems, accessibility, and responsive interactions.",
+      "Composable web and mobile interfaces built with React and React Native, using reusable components, design systems, accessibility, responsive interactions, and predictable rendering performance.",
     technologies: [
+      "React",
       "React Native",
       "TypeScript",
       "Reanimated",
@@ -22,8 +23,9 @@ const architectureLayers = [
     title: "Application",
     subtitle: "State & Logic",
     description:
-      "Predictable application state, feature-based architecture, and business logic separated from presentation.",
+      "Feature-oriented React and React Native architecture that separates presentation, state, business logic, and reusable behavior while keeping complex application flows predictable and testable.",
     technologies: [
+      "React",
       "Redux Toolkit",
       "Zustand",
       "Feature Modules",
@@ -35,7 +37,7 @@ const architectureLayers = [
     title: "Data",
     subtitle: "Local & Remote",
     description:
-      "Reliable data flows designed for real-world mobile conditions, including offline usage, caching, synchronization, and persistence.",
+      "Resilient data architecture designed for real-world mobile conditions with local persistence, caching, offline-first workflows, synchronization, and reliable API boundaries.",
     technologies: [
       "SQLite",
       "Drizzle ORM",
@@ -48,7 +50,7 @@ const architectureLayers = [
     title: "Platform",
     subtitle: "Native Capabilities",
     description:
-      "Native integrations that extend React Native with platform-specific capabilities, performance optimizations, and device APIs.",
+      "Bridging React Native with native platform capabilities through Swift, Objective-C, JSI, and TurboModules while keeping platform-specific complexity isolated and maintainable.",
     technologies: [
       "Swift",
       "Objective-C",
@@ -61,7 +63,7 @@ const architectureLayers = [
     title: "Infrastructure",
     subtitle: "Delivery & Reliability",
     description:
-      "Engineering infrastructure focused on reliable releases, automated quality checks, observability, and production stability.",
+      "Production engineering practices focused on automated delivery, quality gates, release confidence, observability, incident response, and long-term application reliability.",
     technologies: [
       "Azure DevOps",
       "CI/CD",
@@ -77,7 +79,8 @@ export default function Architecture() {
       id="architecture"
       className="relative overflow-hidden border-t border-white/10 py-32"
     >
-        <SectionAtmosphere variant="violet" />
+      <SectionAtmosphere variant="violet" />
+
       {/* Ambient background */}
       <div className="pointer-events-none absolute left-1/2 top-1/3 h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-blue-500/[0.025] blur-3xl" />
 
@@ -85,7 +88,7 @@ export default function Architecture() {
         <SectionHeading
           eyebrow="Architecture"
           title="Systems that scale beyond the screen."
-          description="I approach mobile engineering as a system — from user experience and application logic to data, native capabilities, infrastructure, and production reliability."
+          description="I approach frontend and mobile engineering as a system — connecting React and React Native experiences with application logic, data, native capabilities, infrastructure, and production reliability."
         />
 
         <ArchitectureMotion layers={architectureLayers} />

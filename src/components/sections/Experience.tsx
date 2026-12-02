@@ -3,9 +3,9 @@
 import { useState } from "react";
 import { ChevronDown, MapPin } from "lucide-react";
 
-import Container from "@/src/components/ui/Container";
-import SectionHeading from "@/src/components/ui/SectionHeading";
-import ScrollReveal from "@/src/components/ui/ScrollReveal";
+import Container from "../ui/Container";
+import SectionHeading from "../ui/SectionHeading";
+import ScrollReveal from "../ui/ScrollReveal";
 
 type ExperienceItem = {
   company: string;
@@ -25,18 +25,21 @@ const experiences: ExperienceItem[] = [
     role: "Software Analyst – Mobile (Grade B)",
     period: "Aug 2025 — Present",
     impact:
-      "Improved development velocity, code quality, and engineering efficiency through scalable architecture, automation, and AI-assisted workflows.",
+      "Owning mobile engineering across architecture, development, automation, AI-assisted workflows, and production reliability for React Native and native iOS applications.",
     highlights: [
-      "Owned and delivered a core React Native mobile module end-to-end, driving architecture decisions and mentoring engineers.",
+      "Owned and delivered a core React Native mobile module end-to-end, driving architecture decisions, implementation, release readiness, and mentoring engineers.",
       "Architected reusable UI and utility component systems with centralized theming, reducing duplicate code by ~40% across 20+ components.",
-      "Designed Azure DevOps CI/CD automation, reducing PR review time by ~60%.",
-      "Built an AI-powered LLM-based PR review system with automated comment resolution.",
-      "Delivered deep linking and deferred deep linking with multi-environment support.",
-      "Led production support and incident management while improving application stability.",
+      "Built Azure DevOps CI/CD automation and engineering quality workflows, reducing PR review time by ~60%.",
+      "Built an LLM-powered PR review workflow that analyzes changes, generates review feedback, and assists with automated comment resolution.",
+      "Delivered deep linking and deferred deep linking with multi-environment deployment support.",
+      "Worked across React Native and native iOS layers to strengthen application performance, security, and production reliability.",
+      "Led production support and incident management, tracing issues across application, native, build, and release layers.",
     ],
     technologies: [
       "React Native",
       "TypeScript",
+      "Swift",
+      "iOS",
       "Azure DevOps",
       "CI/CD",
       "LLM",
@@ -45,20 +48,24 @@ const experiences: ExperienceItem[] = [
     ],
     current: true,
   },
+
   {
     company: "Integrate",
-    location: "Chennai",
-    role: "Software Engineer – L2 | React Native & React Developer",
-    period: "Aug 2023 — Aug 2025",
+    role: "Software Engineer – L2",
+    location: "Chennai, India",
+    period: "Aug 2023 – Aug 2025",
+    current: false,
     impact:
-      "Improved development efficiency and code quality through modular architecture, reusable components, and consistent testing practices.",
+      "Built and delivered scalable React Native and React applications, focusing on reusable architecture, maintainable code, performance, and consistent engineering practices across mobile and web experiences.",
     highlights: [
-      "Engineered modular, reusable React Native components, improving code reusability by ~60%.",
-      "Developed and maintained React web components and shared frontend architecture.",
-      "Applied Clean Architecture, MVVM, SOLID principles, and established design patterns.",
-      "Improved application performance and reduced technical debt across multiple releases.",
-      "Improved unit testing with Jest and code quality with SonarQube.",
-      "Collaborated with cross-functional teams to deliver features reliably.",
+      "Developed production-grade React Native applications using TypeScript, reusable components, feature-based architecture, and scalable application patterns.",
+      "Developed React web applications and reusable frontend components, contributing to shared UI patterns and frontend architecture across web experiences.",
+      "Designed reusable React Native and React components, improving consistency and reducing duplicated implementation across features.",
+      "Applied Clean Architecture, MVVM, SOLID principles, and design patterns to improve maintainability and separation of concerns.",
+      "Improved application performance by identifying rendering bottlenecks, optimizing component structure, and reducing unnecessary re-renders.",
+      "Worked on state management, API integrations, navigation, reusable hooks, and business logic across React and React Native applications.",
+      "Improved code quality and maintainability through Jest testing, SonarQube analysis, code reviews, and engineering standards.",
+      "Collaborated with product, backend, QA, and design teams to deliver features from requirements through production release.",
     ],
     technologies: [
       "React Native",
@@ -76,14 +83,14 @@ const experiences: ExperienceItem[] = [
     role: "Software Development Engineer II",
     period: "Apr 2020 — Aug 2023",
     impact:
-      "Delivered scalable mobile solutions while providing technical leadership, mentoring engineers, and improving development and release reliability.",
+      "Combined hands-on mobile engineering with technical leadership, mentoring, architecture practices, and end-to-end product delivery.",
     highlights: [
-      "Built scalable React Native UI components using reusable design patterns.",
-      "Led and mentored a team of 8 engineers through technical guidance and code reviews.",
-      "Applied Clean Architecture, MVVM, SOLID principles, and design patterns.",
-      "Integrated payment gateway solutions and reliable transaction flows.",
-      "Improved CI/CD pipelines and deployment workflows.",
-      "Collaborated with product and cross-functional teams across end-to-end delivery.",
+      "Built scalable React Native applications and reusable UI components using established architectural and design patterns.",
+      "Led and mentored a team of 8 engineers through technical guidance, code reviews, architecture discussions, and development support.",
+      "Applied Clean Architecture, MVVM, SOLID principles, and reusable design patterns across mobile applications.",
+      "Integrated payment gateway solutions and implemented reliable transaction and application flows.",
+      "Improved CI/CD pipelines and deployment workflows to make application delivery more consistent and reliable.",
+      "Worked closely with product and cross-functional teams across planning, implementation, testing, release, and production support.",
     ],
     technologies: [
       "React Native",
@@ -101,12 +108,12 @@ const experiences: ExperienceItem[] = [
     role: "Software Developer",
     period: "May 2018 — Mar 2020",
     impact:
-      "Built a strong foundation in mobile development and cross-platform technologies.",
+      "Built the foundation of my mobile engineering career through native iOS development and early adoption of cross-platform technologies.",
     highlights: [
-      "Developed and launched the first iOS application using MVC architecture.",
-      "Led migration of a legacy application to Flutter.",
-      "Explored React Native and Flutter for cross-platform development.",
-      "Contributed to UI implementation and API integration.",
+      "Developed and launched the first iOS application using Swift and MVC architecture.",
+      "Worked across native iOS development, UI implementation, API integration, and application lifecycle fundamentals.",
+      "Led the migration of a legacy application to Flutter, helping establish a cross-platform development approach.",
+      "Explored React Native and Flutter while evaluating modern approaches to cross-platform mobile development.",
     ],
     technologies: [
       "iOS",
@@ -341,7 +348,6 @@ export default function Experience() {
 
                         <span className="inline-flex min-w-0 items-center gap-1.5">
                           <MapPin size={12} className="shrink-0" />
-
                           <span>{experience.location}</span>
                         </span>
                       </div>
@@ -384,8 +390,8 @@ export default function Experience() {
                           duration-300
                           ${
                             isExpanded
-                            ? "rotate-180 border-white/[0.14] text-neutral-300 xl:hidden"
-                            : "group-hover:hidden"
+                              ? "rotate-180 border-white/[0.14] text-neutral-300 xl:hidden"
+                              : "group-hover:hidden"
                           }
                         `}
                       >
@@ -503,13 +509,13 @@ export default function Experience() {
                                 <div
                                   key={highlight}
                                   className="
-                                      flex
-                                      min-w-0
-                                      gap-3
-                                      text-sm
-                                      leading-6
-                                      text-neutral-500
-                                    "
+                                    flex
+                                    min-w-0
+                                    gap-3
+                                    text-sm
+                                    leading-6
+                                    text-neutral-500
+                                  "
                                 >
                                   <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-400/60" />
 
@@ -540,20 +546,20 @@ export default function Experience() {
                                 <span
                                   key={technology}
                                   className="
-                                      rounded-full
-                                      border
-                                      border-white/[0.07]
-                                      bg-white/[0.02]
-                                      px-3
-                                      py-1.5
-                                      text-[11px]
-                                      font-medium
-                                      text-neutral-500
-                                      transition-colors
-                                      duration-300
-                                      group-hover:border-white/[0.1]
-                                      group-hover:text-neutral-400
-                                    "
+                                    rounded-full
+                                    border
+                                    border-white/[0.07]
+                                    bg-white/[0.02]
+                                    px-3
+                                    py-1.5
+                                    text-[11px]
+                                    font-medium
+                                    text-neutral-500
+                                    transition-colors
+                                    duration-300
+                                    group-hover:border-white/[0.1]
+                                    group-hover:text-neutral-400
+                                  "
                                 >
                                   {technology}
                                 </span>

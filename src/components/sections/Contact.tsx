@@ -14,22 +14,22 @@ import Container from "@/src/components/ui/Container";
 import ScrollReveal from "@/src/components/ui/ScrollReveal";
 import SectionAtmosphere from "../ui/SectionAtmosphere";
 
-const EMAIL = "your-email@example.com";
+const EMAIL = "vinith1496@gmail.com";
 
 const socialLinks = [
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/YOUR_PROFILE",
+    href: "https://www.linkedin.com/in/vinith-s-b4b201138/",
     icon: FaLinkedinIn,
   },
   {
     label: "GitHub",
-    href: "https://github.com/YOUR_USERNAME",
+    href: "https://github.com/Vinith253",
     icon: FaGithub,
   },
   {
     label: "Medium",
-    href: "https://medium.com/@shankarmadeshvaran",
+    href: "https://medium.com/@vinith1496",
     icon: FaMedium,
   },
 ];
