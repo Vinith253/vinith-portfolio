@@ -183,7 +183,7 @@ export default function AnimatedHeroContent() {
         animate={{ opacity: 1 }}
         className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row"
       >
-        <a
+        {/* <a
           href="#projects"
           className="
             group
@@ -211,7 +211,7 @@ export default function AnimatedHeroContent() {
             size={15}
             className="transition-transform duration-300 group-hover:translate-x-1"
           />
-        </a>
+        </a> */}
 
         <a
           href="#contact"
